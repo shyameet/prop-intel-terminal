@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T04:54:58.749Z",
+    "generatedAt": "2026-12-17T12:31:32.156Z",
     "totalEntries": 51,
     "activePromosCount": 49,
     "maxDiscountPercent": 91,
     "upcomingRadarCount": 8,
     "version": "1.0.0",
-    "executionTimeMs": 943
+    "executionTimeMs": 1056
   },
   "upcomingRadar": [
     {
@@ -561,6 +561,32 @@
   ],
   "feed": [
     {
+      "id": "promo-bulenox-4",
+      "title": "Bulenox 91% OFF Flash Promotion",
+      "firm": "Bulenox",
+      "category": "Futures",
+      "eventType": "Flash Promo",
+      "urgency": "urgent",
+      "isUpcoming": false,
+      "summary": "91% discount on Option 1 (trailing) accounts. Maximum of 10 active accounts per trader.",
+      "details": [
+        "Applicable Account Tiers: 25K, 50K, 100K, 250K",
+        "Drawdown Style: Trailing Drawdown",
+        "Status: Confirmed Active",
+        "Verified: September 2026 (Live Confirmed)"
+      ],
+      "promoCode": "BULEN91",
+      "discountPercent": 91,
+      "drawdownType": "Trailing Drawdown",
+      "promoExpiry": "Active Flash",
+      "verificationStatus": "Confirmed Active",
+      "verifiedDate": "September 2026 (Live Confirmed)",
+      "sourceName": "Bulenox Official",
+      "sourceUrl": "https://bulenox.com",
+      "timestamp": "2026-12-17T12:31:31.101Z",
+      "verified": true
+    },
+    {
       "id": "promo-apex-trader-funding-0",
       "title": "Apex 90% OFF New Evaluation Accounts",
       "firm": "Apex Trader Funding",
@@ -583,7 +609,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Apex Trader Funding Official",
       "sourceUrl": "https://apextraderfunding.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.100Z",
       "verified": true
     },
     {
@@ -609,33 +635,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Apex Trader Funding (Renewals) Official",
       "sourceUrl": "https://apextraderfunding.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
-      "verified": true
-    },
-    {
-      "id": "promo-bulenox-4",
-      "title": "Bulenox 91% OFF Flash Promotion",
-      "firm": "Bulenox",
-      "category": "Futures",
-      "eventType": "Flash Promo",
-      "urgency": "urgent",
-      "isUpcoming": false,
-      "summary": "91% discount on Option 1 (trailing) accounts. Maximum of 10 active accounts per trader.",
-      "details": [
-        "Applicable Account Tiers: 25K, 50K, 100K, 250K",
-        "Drawdown Style: Trailing Drawdown",
-        "Status: Confirmed Active",
-        "Verified: September 2026 (Live Confirmed)"
-      ],
-      "promoCode": "BULEN91",
-      "discountPercent": 91,
-      "drawdownType": "Trailing Drawdown",
-      "promoExpiry": "Active Flash",
-      "verificationStatus": "Confirmed Active",
-      "verifiedDate": "September 2026 (Live Confirmed)",
-      "sourceName": "Bulenox Official",
-      "sourceUrl": "https://bulenox.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.100Z",
       "verified": true
     },
     {
@@ -655,10 +655,10 @@
       ],
       "promoCode": "BULEN91",
       "discountPercent": 91,
-      "promoExpiry": "2026-12-19T04:54:57.726Z",
+      "promoExpiry": "2026-12-19T12:31:30.995Z",
       "sourceName": "Bulenox Official Promo Wire",
       "sourceUrl": "https://bulenox.com",
-      "timestamp": "2026-12-17T00:54:57.726Z",
+      "timestamp": "2026-12-17T08:31:30.995Z",
       "verified": true
     },
     {
@@ -678,36 +678,10 @@
       ],
       "promoCode": "SAVE80",
       "discountPercent": 80,
-      "promoExpiry": "2026-12-20T04:54:57.726Z",
+      "promoExpiry": "2026-12-20T12:31:30.995Z",
       "sourceName": "Apex Official Announcement",
       "sourceUrl": "https://apextraderfunding.com",
-      "timestamp": "2026-12-16T22:54:57.726Z",
-      "verified": true
-    },
-    {
-      "id": "promo-tradeify-2",
-      "title": "Tradeify 50% OFF Evaluation & Growth Accounts",
-      "firm": "Tradeify",
-      "category": "Futures",
-      "eventType": "Flash Promo",
-      "urgency": "high",
-      "isUpcoming": false,
-      "summary": "50% discount on Tradeify Select & Growth challenges. Features End-of-Day trailing drawdown only.",
-      "details": [
-        "Applicable Account Tiers: 25K, 50K, 100K, 150K",
-        "Drawdown Style: End-of-Day (EOD)",
-        "Status: Verified Active",
-        "Verified: September 2026 (Live Confirmed)"
-      ],
-      "promoCode": "PROPFT",
-      "discountPercent": 50,
-      "drawdownType": "End-of-Day (EOD)",
-      "promoExpiry": "Active Live",
-      "verificationStatus": "Verified Active",
-      "verifiedDate": "September 2026 (Live Confirmed)",
-      "sourceName": "Tradeify Official",
-      "sourceUrl": "https://tradeify.co",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T06:31:30.995Z",
       "verified": true
     },
     {
@@ -733,7 +707,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Tradeify (Lightning) Official",
       "sourceUrl": "https://tradeify.co",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -759,7 +733,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "MyFundedFutures Official",
       "sourceUrl": "https://myfundedfutures.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -785,7 +759,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "MyFundedFutures (Rapid) Official",
       "sourceUrl": "https://myfundedfutures.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -811,7 +785,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "TakeProfitTrader Official",
       "sourceUrl": "https://takeprofittrader.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -837,7 +811,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Topstep Official",
       "sourceUrl": "https://topstep.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -863,7 +837,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "TradeDay Official",
       "sourceUrl": "https://tradeday.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -889,7 +863,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "UProfit Official",
       "sourceUrl": "https://uprofit.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -915,7 +889,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "TickTick Trader Official",
       "sourceUrl": "https://tickticktrader.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -941,7 +915,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Earn2Trade Official",
       "sourceUrl": "https://earn2trade.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -967,7 +941,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "BluSky Trading Official",
       "sourceUrl": "https://blusky.pro",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -993,7 +967,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Fast Track Trading Official",
       "sourceUrl": "https://fasttracktrading.net",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1019,7 +993,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Elite Trader Funding Official",
       "sourceUrl": "https://elitetraderfunding.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1045,7 +1019,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "Breakout Prop Official",
       "sourceUrl": "https://breakoutprop.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1071,7 +1045,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "HyroTrader Official",
       "sourceUrl": "https://hyrotrader.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1097,7 +1071,7 @@
       "verifiedDate": "September 2026 (Pre-Launch)",
       "sourceName": "MyFundedPerpetuals Official",
       "sourceUrl": "https://myfundedfutures.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1123,7 +1097,7 @@
       "verifiedDate": "September 2026 (Live Confirmed)",
       "sourceName": "TradeThePool Official",
       "sourceUrl": "https://tradethepool.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
       "verified": true
     },
     {
@@ -1149,7 +1123,33 @@
       "verifiedDate": "September 2026 (Alpha Phase)",
       "sourceName": "Prediction Prop Labs Official",
       "sourceUrl": "https://polymarket.com",
-      "timestamp": "2026-12-17T04:54:57.806Z",
+      "timestamp": "2026-12-17T12:31:31.101Z",
+      "verified": true
+    },
+    {
+      "id": "promo-tradeify-2",
+      "title": "Tradeify 50% OFF Evaluation & Growth Accounts",
+      "firm": "Tradeify",
+      "category": "Futures",
+      "eventType": "Flash Promo",
+      "urgency": "high",
+      "isUpcoming": false,
+      "summary": "50% discount on Tradeify Select & Growth challenges. Features End-of-Day trailing drawdown only.",
+      "details": [
+        "Applicable Account Tiers: 25K, 50K, 100K, 150K",
+        "Drawdown Style: End-of-Day (EOD)",
+        "Status: Verified Active",
+        "Verified: September 2026 (Live Confirmed)"
+      ],
+      "promoCode": "PROPFT",
+      "discountPercent": 50,
+      "drawdownType": "End-of-Day (EOD)",
+      "promoExpiry": "Active Live",
+      "verificationStatus": "Verified Active",
+      "verifiedDate": "September 2026 (Live Confirmed)",
+      "sourceName": "Tradeify Official",
+      "sourceUrl": "https://tradeify.co",
+      "timestamp": "2026-12-17T12:31:31.100Z",
       "verified": true
     },
     {
@@ -1169,10 +1169,10 @@
       ],
       "promoCode": "MFFU20",
       "discountPercent": 20,
-      "promoExpiry": "2026-12-21T04:54:57.726Z",
+      "promoExpiry": "2026-12-21T12:31:30.995Z",
       "sourceName": "MFFU Official Discord & X Announcement",
       "sourceUrl": "https://myfundedfutures.com",
-      "timestamp": "2026-12-16T16:54:57.726Z",
+      "timestamp": "2026-12-17T00:31:30.995Z",
       "verified": true
     },
     {
@@ -1192,10 +1192,10 @@
       ],
       "promoCode": "TRUSTED",
       "discountPercent": 40,
-      "promoExpiry": "2026-12-22T04:54:57.726Z",
+      "promoExpiry": "2026-12-22T12:31:30.995Z",
       "sourceName": "Tradeify Official Announcement",
       "sourceUrl": "https://tradeify.co",
-      "timestamp": "2026-12-16T14:54:57.726Z",
+      "timestamp": "2026-12-16T22:31:30.995Z",
       "verified": true
     },
     {
@@ -1220,7 +1220,7 @@
       "promoExpiry": "2026-12-31",
       "sourceName": "Official Announcement & Community Discord",
       "sourceUrl": "https://myfundedfutures.com",
-      "timestamp": "2026-12-16T10:54:57.726Z",
+      "timestamp": "2026-12-16T18:31:30.995Z",
       "verified": true
     },
     {
@@ -1240,10 +1240,10 @@
       ],
       "promoCode": "TICK50",
       "discountPercent": 50,
-      "promoExpiry": "2026-12-20T04:54:57.726Z",
+      "promoExpiry": "2026-12-20T12:31:30.995Z",
       "sourceName": "TickTick Trader Official Wire",
       "sourceUrl": "https://tickticktrader.com",
-      "timestamp": "2026-12-16T08:54:57.726Z",
+      "timestamp": "2026-12-16T16:31:30.995Z",
       "verified": true
     },
     {
@@ -1263,10 +1263,10 @@
       ],
       "promoCode": "LEELOO60",
       "discountPercent": 60,
-      "promoExpiry": "2026-12-19T16:54:57.726Z",
+      "promoExpiry": "2026-12-20T00:31:30.995Z",
       "sourceName": "LeeLoo Trading Feed",
       "sourceUrl": "https://leelootrading.com",
-      "timestamp": "2026-12-16T03:54:57.726Z",
+      "timestamp": "2026-12-16T11:31:30.995Z",
       "verified": true
     },
     {
@@ -1286,10 +1286,10 @@
       ],
       "promoCode": "WAIVEFEE",
       "discountPercent": 40,
-      "promoExpiry": "2026-12-20T16:54:57.726Z",
+      "promoExpiry": "2026-12-21T00:31:30.995Z",
       "sourceName": "TakeProfitTrader Newsletter",
       "sourceUrl": "https://takeprofittrader.com",
-      "timestamp": "2026-12-15T22:54:57.726Z",
+      "timestamp": "2026-12-16T06:31:30.995Z",
       "verified": true
     },
     {
@@ -1309,10 +1309,10 @@
       ],
       "promoCode": "ETF50",
       "discountPercent": 50,
-      "promoExpiry": "2026-12-20T12:54:57.726Z",
+      "promoExpiry": "2026-12-20T20:31:30.995Z",
       "sourceName": "Elite Trader Funding Newsletter",
       "sourceUrl": "https://elitetraderfunding.com",
-      "timestamp": "2026-12-15T17:54:57.726Z",
+      "timestamp": "2026-12-16T01:31:30.995Z",
       "verified": true
     },
     {
@@ -1337,7 +1337,7 @@
       "promoExpiry": null,
       "sourceName": "FTMO Press & Executive Interview",
       "sourceUrl": "https://ftmo.com",
-      "timestamp": "2026-12-15T16:54:57.726Z",
+      "timestamp": "2026-12-16T00:31:30.995Z",
       "verified": true
     },
     {
@@ -1357,10 +1357,10 @@
       ],
       "promoCode": "HYRO20",
       "discountPercent": 20,
-      "promoExpiry": "2026-12-22T04:54:57.726Z",
+      "promoExpiry": "2026-12-22T12:31:30.995Z",
       "sourceName": "HyroTrader Product Release",
       "sourceUrl": "https://hyrotrader.com",
-      "timestamp": "2026-12-15T00:54:57.726Z",
+      "timestamp": "2026-12-15T08:31:30.995Z",
       "verified": true
     },
     {
@@ -1380,10 +1380,10 @@
       ],
       "promoCode": "TOPSTEP49",
       "discountPercent": 50,
-      "promoExpiry": "2026-12-22T04:54:57.726Z",
+      "promoExpiry": "2026-12-22T12:31:30.995Z",
       "sourceName": "Topstep Coaching & Changelog",
       "sourceUrl": "https://topstep.com",
-      "timestamp": "2026-12-16T04:54:57.726Z",
+      "timestamp": "2026-12-16T12:31:30.995Z",
       "verified": true
     },
     {
@@ -1403,10 +1403,10 @@
       ],
       "promoCode": "UPROFIT30",
       "discountPercent": 30,
-      "promoExpiry": "2026-12-21T04:54:57.726Z",
+      "promoExpiry": "2026-12-21T12:31:30.995Z",
       "sourceName": "UProfit Announcements",
       "sourceUrl": "https://uprofit.com",
-      "timestamp": "2026-12-15T12:54:57.726Z",
+      "timestamp": "2026-12-15T20:31:30.995Z",
       "verified": true
     },
     {
@@ -1426,10 +1426,10 @@
       ],
       "promoCode": "CRYPTOBREAK",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-23T20:54:57.726Z",
+      "promoExpiry": "2026-12-24T04:31:30.995Z",
       "sourceName": "Breakout Product Roadmap",
       "sourceUrl": "https://breakoutprop.com",
-      "timestamp": "2026-12-15T04:54:57.726Z",
+      "timestamp": "2026-12-15T12:31:30.995Z",
       "verified": true
     },
     {
@@ -1449,10 +1449,10 @@
       ],
       "promoCode": "FTT25",
       "discountPercent": 25,
-      "promoExpiry": "2026-12-21T18:54:57.726Z",
+      "promoExpiry": "2026-12-22T02:31:30.995Z",
       "sourceName": "Fast Track Trading Update",
       "sourceUrl": "https://fasttracktrading.net",
-      "timestamp": "2026-12-15T02:54:57.726Z",
+      "timestamp": "2026-12-15T10:31:30.995Z",
       "verified": true
     },
     {
@@ -1472,10 +1472,10 @@
       ],
       "promoCode": "E2T20",
       "discountPercent": 20,
-      "promoExpiry": "2026-12-23T00:54:57.726Z",
+      "promoExpiry": "2026-12-23T08:31:30.995Z",
       "sourceName": "Earn2Trade Press Release",
       "sourceUrl": "https://earn2trade.com",
-      "timestamp": "2026-12-14T11:54:57.726Z",
+      "timestamp": "2026-12-14T19:31:30.995Z",
       "verified": true
     },
     {
@@ -1495,10 +1495,10 @@
       ],
       "promoCode": "TRADEDAY20",
       "discountPercent": 20,
-      "promoExpiry": "2026-12-25T12:54:57.726Z",
+      "promoExpiry": "2026-12-25T20:31:30.995Z",
       "sourceName": "TradeDay Official Blog",
       "sourceUrl": "https://tradeday.com",
-      "timestamp": "2026-12-14T04:54:57.726Z",
+      "timestamp": "2026-12-14T12:31:30.995Z",
       "verified": true
     },
     {
@@ -1518,10 +1518,10 @@
       ],
       "promoCode": "BLUSKY25",
       "discountPercent": 25,
-      "promoExpiry": "2026-12-23T20:54:57.726Z",
+      "promoExpiry": "2026-12-24T04:31:30.995Z",
       "sourceName": "BluSky Trading Portal",
       "sourceUrl": "https://blusky.pro",
-      "timestamp": "2026-12-13T20:54:57.726Z",
+      "timestamp": "2026-12-14T04:31:30.995Z",
       "verified": true
     },
     {
@@ -1541,10 +1541,10 @@
       ],
       "promoCode": "FNFUTURES",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-25T12:54:57.726Z",
+      "promoExpiry": "2026-12-25T20:31:30.995Z",
       "sourceName": "FundedNext Official Launch",
       "sourceUrl": "https://fundednext.com",
-      "timestamp": "2026-12-13T10:54:57.726Z",
+      "timestamp": "2026-12-13T18:31:30.995Z",
       "verified": true
     },
     {
@@ -1564,10 +1564,10 @@
       ],
       "promoCode": "LUCID30",
       "discountPercent": 30,
-      "promoExpiry": "2026-12-23T10:54:57.726Z",
+      "promoExpiry": "2026-12-23T18:31:30.995Z",
       "sourceName": "Lucid Trading Launch Wire",
       "sourceUrl": "https://lucidtrading.com",
-      "timestamp": "2026-12-13T05:54:57.726Z",
+      "timestamp": "2026-12-13T13:31:30.995Z",
       "verified": true
     },
     {
@@ -1592,7 +1592,7 @@
       "promoExpiry": "2026-12-31",
       "sourceName": "Fintech Press & Decentralized Markets Syndicate",
       "sourceUrl": "https://polymarket.com",
-      "timestamp": "2026-12-13T04:54:57.726Z",
+      "timestamp": "2026-12-13T12:31:30.995Z",
       "verified": true
     },
     {
@@ -1612,10 +1612,10 @@
       ],
       "promoCode": "SPEED25",
       "discountPercent": 25,
-      "promoExpiry": "2026-12-24T16:54:57.726Z",
+      "promoExpiry": "2026-12-25T00:31:30.995Z",
       "sourceName": "SpeedUp Trader Portal",
       "sourceUrl": "https://speeduptrader.com",
-      "timestamp": "2026-12-13T00:54:57.726Z",
+      "timestamp": "2026-12-13T08:31:30.995Z",
       "verified": true
     },
     {
@@ -1635,10 +1635,10 @@
       ],
       "promoCode": "TTPCRYPTO",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-25T02:54:57.726Z",
+      "promoExpiry": "2026-12-25T10:31:30.995Z",
       "sourceName": "Trade The Pool Portal",
       "sourceUrl": "https://tradethepool.com",
-      "timestamp": "2026-12-12T19:54:57.726Z",
+      "timestamp": "2026-12-13T03:31:30.995Z",
       "verified": true
     },
     {
@@ -1658,10 +1658,10 @@
       ],
       "promoCode": "AQUAFUTURES20",
       "discountPercent": 20,
-      "promoExpiry": "2026-12-23T00:54:57.726Z",
+      "promoExpiry": "2026-12-23T08:31:30.995Z",
       "sourceName": "AquaFunded Expansion Wire",
       "sourceUrl": "https://aquafunded.com",
-      "timestamp": "2026-12-12T14:54:57.726Z",
+      "timestamp": "2026-12-12T22:31:30.995Z",
       "verified": true
     },
     {
@@ -1681,10 +1681,10 @@
       ],
       "promoCode": "ONEUP15",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-27T04:54:57.726Z",
+      "promoExpiry": "2026-12-27T12:31:30.995Z",
       "sourceName": "OneUp Trader Portal",
       "sourceUrl": "https://oneuptrader.com",
-      "timestamp": "2026-12-11T23:54:57.726Z",
+      "timestamp": "2026-12-12T07:31:30.995Z",
       "verified": true
     },
     {
@@ -1704,10 +1704,10 @@
       ],
       "promoCode": "PHIDIAS15",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-25T12:54:57.726Z",
+      "promoExpiry": "2026-12-25T20:31:30.995Z",
       "sourceName": "Phidias Prop Official Release",
       "sourceUrl": "https://phidiaspropfirm.com",
-      "timestamp": "2026-12-11T18:54:57.726Z",
+      "timestamp": "2026-12-12T02:31:30.995Z",
       "verified": true
     },
     {
@@ -1727,10 +1727,10 @@
       ],
       "promoCode": "5ERSFUTURES",
       "discountPercent": 10,
-      "promoExpiry": "2026-12-26T08:54:57.726Z",
+      "promoExpiry": "2026-12-26T16:31:30.995Z",
       "sourceName": "The 5ers Press Release",
       "sourceUrl": "https://the5ers.com",
-      "timestamp": "2026-12-11T08:54:57.726Z",
+      "timestamp": "2026-12-11T16:31:30.995Z",
       "verified": true
     },
     {
@@ -1755,7 +1755,7 @@
       "promoExpiry": null,
       "sourceName": "Derivatives Market Review",
       "sourceUrl": "https://cmegroup.com",
-      "timestamp": "2026-12-10T12:54:57.726Z",
+      "timestamp": "2026-12-10T20:31:30.995Z",
       "verified": true
     },
     {
@@ -1775,10 +1775,10 @@
       ],
       "promoCode": "CFT10",
       "discountPercent": 10,
-      "promoExpiry": "2026-12-25T22:54:57.726Z",
+      "promoExpiry": "2026-12-26T06:31:30.995Z",
       "sourceName": "Crypto Fund Trader Changelog",
       "sourceUrl": "https://cryptofundtrader.com",
-      "timestamp": "2026-12-12T09:54:57.726Z",
+      "timestamp": "2026-12-12T17:31:30.995Z",
       "verified": true
     },
     {
@@ -1798,10 +1798,10 @@
       ],
       "promoCode": "BRIGHT15",
       "discountPercent": 15,
-      "promoExpiry": "2026-12-24T11:54:57.726Z",
+      "promoExpiry": "2026-12-24T19:31:30.995Z",
       "sourceName": "BrightFunded Platform Update",
       "sourceUrl": "https://brightfunded.com",
-      "timestamp": "2026-12-10T22:54:57.726Z",
+      "timestamp": "2026-12-11T06:31:30.995Z",
       "verified": true
     }
   ]
